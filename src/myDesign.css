@@ -5,3 +5,13 @@ h1{
     border: 2 px solid blue;
     border-radius: 10px;
 }
+
+.error{
+    font-size: 80%;
+    color: red;
+    display: block;
+    max-width: 500px;
+}
+.leftPush{
+    margin-left: 30px;
+}
